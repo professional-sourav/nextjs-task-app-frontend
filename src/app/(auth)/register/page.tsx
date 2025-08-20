@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from 'react';
+import Link from "next/link";
 
 export default function RegisterPage() {
     const [firstName, setFirstName] = useState('');
@@ -26,7 +27,7 @@ export default function RegisterPage() {
                 <h2 className="text-white text-3xl font-bold mb-2">Create account</h2>
                 <p className="text-slate-400">
                     Already have an account?
-                    <a href="#" className="text-blue-400 hover:text-blue-300 ml-1">Sign in</a>
+                    <Link href="/login" className="text-blue-400 hover:text-blue-300 ml-1">Sign in</Link>
                 </p>
             </div>
 
